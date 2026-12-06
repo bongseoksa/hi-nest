@@ -21,6 +21,6 @@ export class AppController {
   // 사용처에서 @Get('/hello') 경로(ex. http://localhost:3000/hello)를 호출하면 sayHello() 메서드가 실행됩니다.
   @Get('/hello')
   sayHello(): string {
-    return 'Hello, Everyone!';
+    return this.appService.sayHi();
   }
 }
