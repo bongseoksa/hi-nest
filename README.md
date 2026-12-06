@@ -1,3 +1,14 @@
+## 개요
+NestJS 시작 프로젝트
+
+## 강의 자료
+- https://nomadcoders.co/nestjs-fundamentals
+
+## 정리 자료
+- 스터디 노션: https://app.notion.com/p/NestJS-API-42e141f8c327801fb143c549cdf748de?source=copy_link
+
+<hr />
+
 <p align="center">
   <a href="http://nestjs.com/" target="blank"><img src="https://nestjs.com/img/logo-small.svg" width="120" alt="Nest Logo" /></a>
 </p>

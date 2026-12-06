@@ -5,6 +5,11 @@ import { AppService } from './app.service.js';
 
 export const { ObserveModule, ObserveInstrument } = createObserveModule();
 
+/**
+ * @Module 은 NestJS에서 모듈을 정의하는 데 사용되는 데코레이터입니다. 
+ * 모듈은 관련된 기능을 그룹화하고, 의존성을 관리합니다.
+ * @Module 데코레이터는 클래스에 적용되며, imports, controllers, providers 등의 속성을 통해 모듈의 구성 요소를 정의합니다.
+ * */ 
 @Module({
   imports: [
     // Distributed tracing, auto-correlated logs, request/job metrics, error
